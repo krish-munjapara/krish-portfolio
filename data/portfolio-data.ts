@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Krish Munjapara",
-  title: "Big Data Analytics Student",
+  title: "CSE(Big Data Analytics) Student",
   tagline: "Building AI-powered applications, data-driven dashboards, and scalable software solutions.",
   location: "Vadodara, Gujarat, India",
   email: "munjaparakrish25@gmail.com",
@@ -16,8 +16,8 @@ export const animatedRoles = [
 ]
 
 export const stats = [
-  { value: 250, suffix: "+", label: "DSA Problems Solved" },
-  { value: 2, suffix: "+", label: "Major Projects" },
+  { value: 50, suffix: "+", label: "DSA Problems Solved" },
+  { value: 4, suffix: "+", label: "Major Projects" },
   { value: 4, suffix: "+", label: "Certifications" },
   { value: 98.79, suffix: "", label: "Percentile Achievement" },
 ]
@@ -96,7 +96,7 @@ export const education = [
     institution: "Parul Institute of Engineering & Technology",
     location: "Vadodara",
     duration: "Aug 2023 – Jun 2027",
-    grade: "CGPA: 7.16/10",
+    grade: "CGPA: 7.36/10",
   },
   {
     degree: "Higher Secondary (Class XII)",
